@@ -95,5 +95,6 @@ python main.py train_hyltra --csv_path path/to/your.csv --epochs 10 --t_spad_ckp
 - 将 T-SPAD 的输入由“变长前缀”替换为“固定滑窗”并进行批量化展开，获得更高训练吞吐；
 - 将 `prev_coords` 在推理时替换为模型滚动预测（训练时仍可使用 teacher forcing）；
 - 集成真实数据解析与训练脚本参数化；
-- 在输出序列上增加滑动窗口平滑（RNN+LSTM.pdf 所述）。
+
+
 
